@@ -9,8 +9,9 @@ This is a personal physical wave modeling project aimed at deepening my knowledg
 I am a student at Polytech Lille specializing in embedded systems, after a really interesting internship at the University of Seville, where I developped an USV for eDNA collection in ports, I'm currently doing a exchange semester in the CUCEI in Guadalajara, Mexico. 
 As I have some free time and love surfing, I decided to embark on this project exploring coastal wave physics to better understand this field.
 
-PS : I did the README file in english to be able to share it, but the code itself is in french and the comments too.
+This is a two parts project, The first one is learning the theory and implementing it in python, and the second one is using thoses functions with real data.
 
+PS : I did the README file in english to be able to share it, but the code itself is mostly in french and the comments too.
 
 
 ## Project structure
@@ -33,9 +34,7 @@ PS : I did the README file in english to be able to share it, but the code itsel
 
 ## Projet 2 - Analysis of real data
 
-This project goal is to make me use the maths I learned in the first project.
-
-What I did : 
+I chose to do it with a buoy in the south of Britany because I know and like this spot, this near Penmarc'h 
 
 ### Wave data
 - Retrievied data from a CANDHIS buoy I've chosen (Penmarc'h buoy)
@@ -53,9 +52,12 @@ What I did :
 
 <img src="figures/Topographic_model_LaTorche.png" alt="Topographic 3D model of La Torhce" width="1000">
 
+### Modeling
 
-###
+To model the full surface of the waves, Firstly I did it on one latitude and then I'll implement the method on the other latitude.
 
+
+I begun with the modeling of the wave height with the shoaling coefficient I implemented in the first project, then with the breaking depth known we can also model the breaking of the wave, or at least get information on the general form it has with the Iribarren number.
 
 ## Installation
 

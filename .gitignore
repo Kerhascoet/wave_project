@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+Cours modelisation de vague/
+outputs/
+data/
+*.7z
+*.xyz
+Thumbs.db
+.DS_Store
