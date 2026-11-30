@@ -1,7 +1,8 @@
 # Coastal Wave Modelling: from linear theory to a real surf spot
 
-**How does an offshore swell turn into a breaking wave on a real beach?**
-In this personal project I implement linear wave theory in Python, then apply it to real wave-buoy measurements and a 1 m resolution seabed survey to model how swells transform and break at **La Torche** (Brittany, France).
+**How is a offshore swell born, the science behing it and does it turn into a breaking wave on a real beach?**
+
+That's what I wanted to learn begining this personal project. I implement linear wave theory in Python, then apply it to real wave-buoy measurements and a 1 m resolution seabed survey to model how swells transform and break at **La Torche** (Brittany, France).
 
 <p align="center">
   <img src="figures/vague_torche.gif" alt="Animated water surface over the real seabed profile of La Torche" width="850">
@@ -10,21 +11,13 @@ In this personal project I implement linear wave theory in Python, then apply it
 
 ---
 
-## Highlights
-
-- **Dispersion relation** solved numerically for any depth (Brent's method), giving wavelength, phase speed and group velocity
-- **Shoaling and breaking**: height evolution through energy-flux conservation, breaking point from the Miche criterion
-- **Real wave data**: 1,774 half-hourly sea states (CANDHIS buoy, Nov–Dec 2009), filtered to W/SW swells and converted back to deep water
-- **Real seabed**: Litto3D 1 m digital terrain model, 3D topography of La Torche
-- **Wave transformation along a real beach profile**: breaking point, breaker type (Iribarren number) and an animated water surface
-
 ## Project status
 
 - [x] **Part 1**: Linear wave theory (dispersion, shoaling, breaking)
-- [x] **Part 2a**: Buoy data processing (filtering, deep-water height, wave power)
-- [x] **Part 2b**: Seabed topography of La Torche
-- [x] **Part 2c**: Wave height, breaking and animation along one cross-shore profile
-- [ ] **Part 2d**: Extend the model to all cross-shore profiles of the spot
+- [x] **Part 2.a**: Buoy data processing (filtering, deep-water height, wave power)
+- [x] **Part 2.b**: Seabed topography of La Torche
+- [x] **Part 2.c**: Wave height, breaking and animation along one cross-shore profile
+- [ ] **Part 2.d**: Extend the model to all cross-shore profiles of the spot
 - [ ] **Next ideas**: run the model on the whole buoy series, add refraction (wave direction) and tide
 
 ---
