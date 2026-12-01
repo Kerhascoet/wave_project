@@ -45,7 +45,7 @@ Notebook: [`notebooks/01_dispersion.ipynb`](notebooks/01_dispersion.ipynb)
 
 Notebook: [`notebooks/02_buoy_data.ipynb`](notebooks/02_buoy_data.ipynb)
 
-### 2.1 Wave data: CANDHIS buoy off Penmarc'h
+### 2.a Wave data: CANDHIS buoy off Penmarc'h
 
 <img src="figures/screenshot_bouée_penmarc'h.png" alt="Buoy location in south Finistère" width="400">
 
@@ -106,7 +106,7 @@ wave_project/
 └── README.md
 ```
 
-## Getting started
+## How to run it
 
 ### 1. Install
 
