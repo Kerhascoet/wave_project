@@ -56,14 +56,14 @@ Notebook: [`notebooks/02_buoy_data.ipynb`](notebooks/02_buoy_data.ipynb)
 
 <img src="figures/H_T_P_bouée_penmarc'h.png" alt="Wave height, period and power at the Penmarc'h buoy, Nov–Dec 2009" width="1000">
 
-### 2.2 Seabed: Litto3D, La Torche
+### 2.b Seabed: Litto3D, La Torche
 
 - Source: Litto3D® Finistère 2014 (Shom / IGN), 1 m grid in 1 km × 1 km tiles, Lambert-93, elevations in IGN69
 - In one tile, I keep only the **345 cross-shore rows that cross the shoreline** (rows that have both negative and positive elevations)
 
 <img src="figures/Topographic_model_LaTorche.png" alt="3D topography of La Torche" width="800">
 
-### 2.3 Wave transformation along a real beach profile
+### 2.c Wave transformation along a real beach profile
 
 For one cross-shore profile and one measured sea state:
 
